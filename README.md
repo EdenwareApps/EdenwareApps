@@ -89,6 +89,23 @@ Press again and it is exactly where you left it.
 
 <br />
 
+## We build on commission too
+
+The same team behind these apps also works for clients — desktop applications, Windows automation,
+video pipelines and legacy PHP moved to Node.js. Closed scope, price agreed in writing, delivered in
+English, Portuguese and Spanish.
+
+| | |
+|:--|:--|
+| **Desktop apps** | Windows, Linux and macOS — from the installer to the automatic update. |
+| **Automation and pipelines** | Windows automation, batch video processing, data extraction and integrations. |
+| **Rescue and migration** | Legacy PHP moved to Node.js, HTML turned into templates, old builds made shippable again. |
+
+<a href="https://edenware.app/solutions/"><b>See the services →</b></a> ·
+<a href="mailto:contact@edenware.app?subject=Project%20-%20Edenware"><b>Talk about a project</b></a>
+
+<br />
+
 ## How we work
 
 | | |
@@ -146,7 +163,8 @@ tracked for 90 days, paid from US$ 20.
 
 ### Building something that needs a tool nobody made yet?
 
-Open an issue, or write to **[edenware.app](https://edenware.app)**.
+<a href="https://edenware.app/solutions/"><b>We take on development work →</b></a><br />
+Or open an issue, or write to **[contact@edenware.app](mailto:contact@edenware.app?subject=Project%20-%20Edenware)**.
 
 <a href="https://github.com/sponsors/EdenwareApps"><img src="https://img.shields.io/badge/Sponsor%20the%20work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 
