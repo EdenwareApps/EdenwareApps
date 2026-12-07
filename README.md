@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B4DE0,60:6D28D9,100:2A1B45&height=180&section=header&text=Edenware&fontSize=70&fontColor=ffffff&desc=Apps%20that%20put%20you%20back%20in%20control%20of%20your%20screen&descAlignY=76&descSize=18&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B4DE0,60:6D28D9,100:2A1B45&height=180&section=header&text=Edenware&fontSize=70&fontColor=ffffff&desc=Apps%20that%20put%20you%20back%20in%20control%20of%20your%20screen&descAlignY=76&descSize=18&animation=fadeIn" alt="Edenware" />
 
 ### Software you can check, own and keep.
 
@@ -8,9 +8,9 @@ Open source since 2008 · no subscriptions · no lock-in · no account required
 
 <br />
 
-<a href="https://edenware.app"><img src="https://img.shields.io/badge/edenware.app-9B4DE0?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://github.com/EdenwareApps/Megacubo"><img src="https://img.shields.io/github/stars/EdenwareApps/Megacubo?style=for-the-badge&logo=github&label=Megacubo&color=8B5CF6" /></a>
-<a href="https://edenware.app/hub"><img src="https://img.shields.io/badge/Partners-40%25%20per%20sale-22C55E?style=for-the-badge" /></a>
+<a href="https://edenware.app"><img src="https://img.shields.io/badge/edenware.app-9B4DE0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Edenware website" /></a>
+<a href="https://github.com/EdenwareApps/Megacubo"><img src="https://img.shields.io/github/stars/EdenwareApps/Megacubo?style=for-the-badge&logo=github&label=Megacubo&color=8B5CF6" alt="Megacubo stars on GitHub" /></a>
+<a href="https://edenware.app/hub"><img src="https://img.shields.io/badge/Partners-40%25%20per%20sale-22C55E?style=for-the-badge" alt="Edenware Partners" /></a>
 <a href="#help-us-improve-our-apps"><img src="https://img.shields.io/badge/Share%20feedback-8B5CF6?style=for-the-badge" alt="Share feedback" /></a>
 
 </div>
@@ -129,7 +129,7 @@ English, Portuguese and Spanish.
 ## Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,electron,react,vue,html,css,java,kotlin,androidstudio,python,mysql,sqlite,git,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,nodejs,electron,react,vue,html,css,java,kotlin,androidstudio,python,mysql,sqlite,git,linux&theme=dark" alt="Technologies used by Edenware" />
 </p>
 
 <br />
@@ -137,12 +137,12 @@ English, Portuguese and Spanish.
 ## Numbers
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=EdenwareApps&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=8B5CF6&text_color=C9D1D9&include_all_commits=true" />
-<img height="165" src="https://streak-stats.demolab.com?user=EdenwareApps&hide_border=true&background=0D1117&stroke=30363D&ring=A855F7&fire=8B5CF6&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" />
+<img src="./assets/public-repos.svg" alt="Edenware public repository and star counts" />
+<img height="165" src="https://streak-stats.demolab.com?user=EdenwareApps&hide_border=true&background=0D1117&stroke=30363D&ring=A855F7&fire=8B5CF6&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdenwareApps&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9&langs_count=8" />
+<img src="./assets/languages.svg" alt="Most common primary languages across Edenware public repositories" />
 </p>
 
 <br />
@@ -150,12 +150,12 @@ English, Portuguese and Spanish.
 ## Worth a star
 
 <p align="center">
-<a href="https://github.com/EdenwareApps/Megacubo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=EdenwareApps&repo=Megacubo&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=8B5CF6&text_color=C9D1D9" /></a>
-<a href="https://github.com/EdenwareApps/SnapAway"><img src="https://github-readme-stats.vercel.app/api/pin/?username=EdenwareApps&repo=SnapAway&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=8B5CF6&text_color=C9D1D9" /></a>
+<a href="https://github.com/EdenwareApps/Megacubo"><img src="./assets/megacubo.svg" alt="Megacubo: IPTV player with EPG and casting" /></a>
+<a href="https://github.com/EdenwareApps/SnapAway"><img src="./assets/snapaway.svg" alt="SnapAway: Hide and restore selected windows" /></a>
 </p>
 <p align="center">
-<a href="https://github.com/EdenwareApps/jexidb"><img src="https://github-readme-stats.vercel.app/api/pin/?username=EdenwareApps&repo=jexidb&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=8B5CF6&text_color=C9D1D9" /></a>
-<a href="https://github.com/EdenwareApps/FileUnlocker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=EdenwareApps&repo=FileUnlocker&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=8B5CF6&text_color=C9D1D9" /></a>
+<a href="https://github.com/EdenwareApps/jexidb"><img src="./assets/jexidb.svg" alt="jexidb: Embedded database for JavaScript" /></a>
+<a href="https://github.com/EdenwareApps/FileUnlocker"><img src="./assets/fileunlocker.svg" alt="FileUnlocker: Unlock and delete files in use" /></a>
 </p>
 
 <br />
@@ -176,6 +176,6 @@ tracked for 90 days, paid from US$ 20.
 <a href="https://edenware.app/solutions/"><b>We take on development work →</b></a><br />
 Or open an issue, or write to **[contact@edenware.app](mailto:contact@edenware.app?subject=Project%20-%20Edenware)**.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2A1B45&height=110&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2A1B45&height=110&section=footer" alt="" />
 
 </div>
