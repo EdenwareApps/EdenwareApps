@@ -11,9 +11,19 @@ Open source since 2008 · no subscriptions · no lock-in · no account required
 <a href="https://edenware.app"><img src="https://img.shields.io/badge/edenware.app-9B4DE0?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://github.com/EdenwareApps/Megacubo"><img src="https://img.shields.io/github/stars/EdenwareApps/Megacubo?style=for-the-badge&logo=github&label=Megacubo&color=8B5CF6" /></a>
 <a href="https://edenware.app/hub"><img src="https://img.shields.io/badge/Partners-40%25%20per%20sale-22C55E?style=for-the-badge" /></a>
-<a href="https://github.com/sponsors/EdenwareApps"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
+<a href="#help-us-improve-our-apps"><img src="https://img.shields.io/badge/Share%20feedback-8B5CF6?style=for-the-badge" alt="Share feedback" /></a>
 
 </div>
+
+<br />
+
+## Help us improve our apps
+
+**The best way to help is to try any Edenware app and tell us how it went.** We need more people testing our apps on their own devices. A sentence about what worked, what was confusing or what broke is enough. If you can, tell us which app and device you used.
+
+[Send feedback by email](mailto:contact@edenware.app?subject=Edenware%20app%20feedback), or open an issue in the app's repository if it has one.
+
+If you're also able to contribute financially, [GitHub Sponsors](https://github.com/sponsors/EdenwareApps) helps us keep maintaining our open-source projects. Thank you for supporting the work.
 
 <br />
 
@@ -165,8 +175,6 @@ tracked for 90 days, paid from US$ 20.
 
 <a href="https://edenware.app/solutions/"><b>We take on development work →</b></a><br />
 Or open an issue, or write to **[contact@edenware.app](mailto:contact@edenware.app?subject=Project%20-%20Edenware)**.
-
-<a href="https://github.com/sponsors/EdenwareApps"><img src="https://img.shields.io/badge/Sponsor%20the%20work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2A1B45&height=110&section=footer" />
 
