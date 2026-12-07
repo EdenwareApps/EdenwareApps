@@ -137,11 +137,11 @@ English, Portuguese and Spanish.
 ## Numbers
 
 <p align="center">
-<img src="./assets/public-repos.svg" alt="Edenware public repository and star counts" />
 <img height="165" src="https://streak-stats.demolab.com?user=EdenwareApps&hide_border=true&background=0D1117&stroke=30363D&ring=A855F7&fire=8B5CF6&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
+<img src="./assets/public-repos.svg" alt="Edenware public repository and star counts" />
 <img src="./assets/languages.svg" alt="Most common primary languages across Edenware public repositories" />
 </p>
 
